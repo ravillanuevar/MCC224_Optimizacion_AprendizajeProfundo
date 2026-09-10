@@ -1,2 +1,2 @@
-#Se agregan referencias pendiente de revisión
+# Referencias pendiente de revisión
 https://web.stanford.edu/~boyd/cvxbook/
