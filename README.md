@@ -1,2 +1,2 @@
-# MCC224_Optimizaci-n_AprendizajeProfundo
+# MCC224_Optimizacion_AprendizajeProfundo
 Curso de Maestría en Ciencias de la Computación
