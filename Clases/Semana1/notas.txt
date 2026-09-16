@@ -1,0 +1,31 @@
+Métricas, depende del objetivo científico
+Exactitud global (accuracy)
+Recall por clase
+Exactitud balanceada
+macro-F1
+Matriz de confusión
+=====================
+Precisión, recall y F1
+Clase: cámisa
+TP: True positive
+FP: False Positive
+precision = TP/(TP+FP)
+recall = TP/TP+FN
+F1=0.02precision.recall/precision+recall
+f1: media armónica, penaliza el desequilibrio entre precision y recall
+==========================================
+Otras Métricas
+macro-F1=1/k
+Matriz de confusión
+====================
+Cross-entropy ponderada
+Se cambia el objetivo de entrenamiento
+CrossEntropyLoss
+
+=================Temas Adicionales=============================
+https://www.datacamp.com/es/tutorial/softmax-activation-function-in-python
+https://www.datacamp.com/es/tutorial/maximum-likelihood-estimation-mle
+https://www.datacamp.com/es/tutorial/loss-function-in-machine-learning
+https://www.datacamp.com/es/tutorial/the-cross-entropy-loss-function-in-machine-learning
+https://www.datacamp.com/es/tutorial/precision-vs-recall
+https://www.datacamp.com/es/tutorial/precision-recall-curve-tutorial
