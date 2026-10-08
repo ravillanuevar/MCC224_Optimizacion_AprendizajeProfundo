@@ -1,6 +1,6 @@
 # Registro de Estudio
 
-2026-10-08
+## 2026-10-08
 
 Duración: 2 horas
 
