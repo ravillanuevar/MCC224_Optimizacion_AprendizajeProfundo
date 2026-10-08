@@ -8,14 +8,18 @@ TODO
 
 - [ ] Revisar exploding gradients
 
-DOING
-
 - [ ] Comparación SGD vs Momentum
-
-DONE
 
 - [ ] Instalación entorno
 
 - [ ] Optimización convexa
 
 - [ ] Descenso por gradiente básico
+
+DOING
+
+
+
+DONE
+
+
