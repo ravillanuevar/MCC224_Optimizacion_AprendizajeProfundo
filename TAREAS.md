@@ -1,4 +1,4 @@
-TODO
+# TODO
 
 - [ ] Leer artículo sobre Adam
 
@@ -16,10 +16,10 @@ TODO
 
 - [ ] Descenso por gradiente básico
 
-DOING
+# DOING
 
 
 
-DONE
+# DONE
 
 
