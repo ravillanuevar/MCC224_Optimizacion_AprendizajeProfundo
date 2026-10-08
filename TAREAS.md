@@ -6,16 +6,16 @@ TODO
 
 - [ ] Implementar RMSProp
 
-- [x] Revisar exploding gradients
+- [ ] Revisar exploding gradients
 
 DOING
 
-Comparación SGD vs Momentum
+- [ ] Comparación SGD vs Momentum
 
 DONE
 
-Instalación entorno
+- [ ] Instalación entorno
 
-Optimización convexa
+- [ ] Optimización convexa
 
-Descenso por gradiente básico
+- [ ] Descenso por gradiente básico
