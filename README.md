@@ -7,24 +7,30 @@ descenso por gradiente y sus variantes, regularización, generalización y estab
 El curso integra fundamentos matemáticos con el análisis y entrenamiento eficiente de redes
 neuronales profundas aplicadas a problemas complejos.
 
-Optimización y Aprendizaje Profundo
-Objetivo General
-Dominar los fundamentos matemáticos y computacionales de los métodos de optimización utilizados en el entrenamiento de modelos de aprendizaje profundo.
+## Optimización y Aprendizaje Profundo
 
-Estado General
-Progreso: 15%
+### Objetivos
+- Fundamentos Matemáticos
+- Gradient Descent
+- Backpropagation
+- Regularización
+- CNN
+- Transformers
 
-Proyecto Actual: Implementar y comparar SGD, Momentum y Adam.
+### Laboratorios
+- Lab 01
+- Lab 02
+- Lab 03
+- Lab 04
 
-Próximo Hito: Entrenar una red neuronal profunda para clasificación de imágenes.
+### Proyectos
+- Benchmark SGD vs Adam
+- MLP para MNIST
+- Regularización CIFAR10
+- Proyecto Final
 
-Métricas
-Horas de estudio: 12 h Labs completados: 2 / 10 Proyectos completados: 0 / 3 Lecturas completadas: 4 / 15
-
-Próxima Sesión
-
-Revisar Momentum
-
-Resolver ejercicios de convergencia
-
-Ejecutar experimento comparativo SGD vs Adam
+### Papers
+- Adam
+- BatchNorm
+- ResNet
+- Attention
