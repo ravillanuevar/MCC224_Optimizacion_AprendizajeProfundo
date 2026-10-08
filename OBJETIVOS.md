@@ -1,4 +1,4 @@
-#Objetivos del Curso
+##Objetivos del Curso
 
 Objetivo 1
 Comprender optimización convexa.
