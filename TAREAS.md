@@ -2,11 +2,11 @@ TODO
 
 - [ ] Leer artículo sobre Adam
 
-Resolver ejercicio 4.5
+- [ ] Resolver ejercicio 4.5
 
-Implementar RMSProp
+- [ ] Implementar RMSProp
 
-Revisar exploding gradients
+- [X] Revisar exploding gradients
 
 DOING
 
