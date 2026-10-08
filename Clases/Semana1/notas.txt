@@ -29,3 +29,88 @@ https://www.datacamp.com/es/tutorial/loss-function-in-machine-learning
 https://www.datacamp.com/es/tutorial/the-cross-entropy-loss-function-in-machine-learning
 https://www.datacamp.com/es/tutorial/precision-vs-recall
 https://www.datacamp.com/es/tutorial/precision-recall-curve-tutorial
+
+Deep Learning
+===========
+Comprender los fundamentos del Deep Learning moderno, incluyendo redes neuronales, entrenamiento, generalización y arquitecturas avanzadas.
+
+→ Diseñar y adaptar soluciones industriales en visión, lenguaje, documentos, audio y series temporales con modelos preentrenados.
+
+→ Implementar prototipos funcionales con Python, PyTorch, Hugging Face y APIs de modelos de lenguaje.
+
+→ Desarrollar arquitecturas avanzadas basadas en RAG y agentes inteligentes para aplicaciones empresariales.
+
+→ Evaluar modelos de IA considerando métricas técnicas, calidad de datos, costos, latencia y viabilidad de implementación.
+
+→ Desplegar soluciones en producción controlando riesgos, eficiencia y rendimiento en contextos reales.
+
+Fundamentos de Deep Learning
+Reconoceremos los problemas industriales que pueden formularse como soluciones basadas en Deep Learning, con casos en visión, documentos, audio, LLMs, agentes y series temporales.
+
+Diseñaremos protocolos experimentales, diagnosticaremos fallas de entrenamiento y definiremos criterios de evaluación trabajando data strategy, overfitting y regularización.
+
+Implementaremos una red neuronal simple y comprenderemos el ciclo completo de entrenamiento: tensores, capas, forward, loss, backpropagation y optimización con PyTorch.
+
+Proyecto Integrador
+Definiremos el caso industrial del proyecto integrador y formularemos una primera estrategia técnica considerando problema, datos, usuario, restricciones y métricas. 
+
+Computer Vision
+Comprenderemos por qué las CNN son efectivas para imágenes y cuándo siguen siendo relevantes, explorando convolución, filtros, pooling y jerarquía visual.
+
+Aprenderemos a adaptar modelos visuales preentrenados a problemas industriales con datos limitados, usando congelamiento, fine-tuning y data augmentation.
+
+Modelos Secuenciales
+Modelaremos secuencias con LSTM, comprendiendo estados ocultos, memoria y dependencias largas aplicadas a sensores, logs, texto corto y audio. 
+
+Transformers
+Entenderemos attention y self-attention como mecanismos para modelar relaciones globales, explorando query, key, value, multi-head attention y el bloque Transformer.
+
+Usaremos modelos preentrenados desde Hugging Face comprendiendo tokenización, embeddings, fine-tuning y clasificación con criterios claros de aplicación.
+
+Computer Vision Moderna
+Aplicaremos Transformers a visión con ViT, patch embeddings y CLIP, conectando imágenes, texto y recuperación multimodal.
+Ampliaremos el panorama de visión industrial hacia tareas de geometría, movimiento, seguimiento y monitoreo visual con anomalías en video.
+Resolveremos problemas visuales donde la clasificación no alcanza, comparando enfoques con YOLO, DETR, RT-DETR y SAM con métricas de despliegue.
+
+LLMs
+Comprenderemos cómo un LLM genera texto y cómo controlar sus salidas explorando decoder-only Transformer, logits, sampling, temperatura y parámetros de control.
+
+Adaptaremos modelos grandes sin reentrenamiento completo usando LoRA, PEFT y adapters, con criterios claros de cuándo conviene hacerlo.
+
+Diseñaremos interacciones con LLMs evaluables de forma sistemática, trabajando instrucciones, few-shot, outputs estructurados y métricas de calidad.
+
+Proyecto Integrador 
+Revisaremos el avance técnico del proyecto y ajustaremos la estrategia de arquitectura, adaptación y evaluación antes de construir el sistema final. 
+
+RAG
+Construiremos soluciones que respondan usando conocimiento externo trazable, trabajando embeddings, chunking, vector stores y retrieval. 
+Mejoraremos pipelines RAG evaluando groundedness, recall, precisión y citas, aplicando reranking para respuestas más sustentadas. 
+
+Agentes
+Diseñaremos agentes útiles para flujos empresariales con herramientas, planificación, memoria y control sin perder trazabilidad. 
+Diferenciaremos agentes, workflows y automatizaciones determinísticas para aplicaciones empresariales, con foco en guardrails, costos y límites de autonomía. 
+
+Documentos AI
+Aplicaremos visión y lenguaje a documentos empresariales estructurados y no estructurados: facturas, contratos, tablas y reportes con OCR y layout. 
+
+Multimodalidad
+ Diseñaremos soluciones que combinen información visual, textual y documental usando embeddings y recuperación multimodal. 
+
+Modelos generativos
+Entenderemos el rol de los espacios latentes en la generación moderna explorando autoencoders, VAE y generación probabilística. 
+Adaptaremos y controlaremos modelos generativos para necesidades industriales, diseñando workflows de edición de imagen, audio y video con criterios de calidad y reproducibilidad. 
+Comprenderemos y usaremos diffusion models para generación y edición visual, trabajando denoising, noise prediction, schedulers y conditioning. 
+
+Audio y Voice AI
+Diseñaremos soluciones de análisis de voz para call centers, reuniones y soporte, trabajando transcripción, diarización, resumen y clasificación de llamadas.
+Integraremos ASR, LLM, RAG y TTS en un flujo de asistente de voz, explorando síntesis de voz, latencia y experiencia conversacional. 
+
+Deep learning para datos operacionales
+Diseñaremos y evaluaremos un pipeline de Deep Learning para detectar comportamientos anómalos en señales operacionales, aplicado a un caso de mantenimiento predictivo.
+
+Proyecto Integrador
+Revisaremos el prototipo avanzado, validaremos métricas, identificaremos riesgos técnicos y prepararemos la transición hacia el despliegue y la presentación final. 
+
+Industralización de modelos
+Evaluaremos la viabilidad industrial de una solución de Deep Learning considerando latencia, privacidad, sesgos, trazabilidad, alucinaciones y costo por inferencia. 
+Diseñaremos un plan mínimo de despliegue y operación para una solución empresarial, trabajando APIs, inferencia, monitoreo, cuantización y documentación técnica. 
