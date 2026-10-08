@@ -6,7 +6,7 @@ TODO
 
 - [ ] Implementar RMSProp
 
-- [X] Revisar exploding gradients
+- [x] Revisar exploding gradients
 
 DOING
 
