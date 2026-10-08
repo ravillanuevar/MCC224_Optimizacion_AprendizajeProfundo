@@ -1,2 +1,6 @@
 Libros Deep Learning
 https://github.com/janishar/mit-deep-learning-book-pdf
+https://github.com/fchollet/deep-learning-with-python-notebooks
+https://github.com/jojo62000/DeepLearningWithPython_SecondEdition
+https://deeplearningwithpython.io/chapters/chapter01_what-is-deep-learning/
+https://github.com/joeldg/Deep-learning-books/tree/master
