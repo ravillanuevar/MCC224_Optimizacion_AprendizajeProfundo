@@ -16,6 +16,9 @@ Métricas
 Horas de estudio: 12 h Labs completados: 2 / 10 Proyectos completados: 0 / 3 Lecturas completadas: 4 / 15
 
 Próxima Sesión
+
 Revisar Momentum
+
 Resolver ejercicios de convergencia
+
 Ejecutar experimento comparativo SGD vs Adam
