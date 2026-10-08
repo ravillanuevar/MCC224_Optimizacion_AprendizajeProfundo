@@ -11,6 +11,7 @@ Implementar ejemplos en Python
 
 Objetivo 2
 Dominar descenso por gradiente.
+
 Criterio de éxito:
 
 Implementar SGD desde cero
