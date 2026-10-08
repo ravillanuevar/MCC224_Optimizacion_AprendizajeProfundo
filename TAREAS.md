@@ -1,6 +1,6 @@
 TODO
 
-Leer artículo sobre Adam
+- [] Leer artículo sobre Adam
 
 Resolver ejercicio 4.5
 
