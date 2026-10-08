@@ -7,9 +7,11 @@ Aprendido:
 
 Gradiente descendente
 Learning Rate
+
 Dificultades:
 
 Comprender convergencia
+
 Próximo paso:
 
 Implementar SGD
@@ -20,6 +22,7 @@ Aprendido:
 
 Momentum
 Problema de mínimos locales
+
 Próximo paso:
 
 Comparar SGD y Momentum
