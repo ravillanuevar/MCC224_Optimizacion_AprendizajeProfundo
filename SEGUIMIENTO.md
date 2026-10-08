@@ -1,6 +1,7 @@
 # Registro de Estudio
 
 2026-10-08
+
 Duración: 2 horas
 
 Aprendido:
@@ -15,7 +16,9 @@ Comprender convergencia
 Próximo paso:
 
 Implementar SGD
+
 2026-10-10
+
 Duración: 3 horas
 
 Aprendido:
