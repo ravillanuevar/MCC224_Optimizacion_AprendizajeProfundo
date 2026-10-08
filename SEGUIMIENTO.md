@@ -17,7 +17,7 @@ Próximo paso:
 
 Implementar SGD
 
-2026-10-10
+### 2026-10-10
 
 Duración: 3 horas
 
