@@ -17,6 +17,7 @@
 - [ ] Descenso por gradiente básico
     
 - [ ] https://github.com/jojo62000/DeepLearningWithPython_SecondEdition/blob/main/Chapter%201.ipynb
+- [ ] https://github.com/ravillanuevar/AprendiendoDeepLearning
 
 # DOING
 
