@@ -24,6 +24,7 @@ CrossEntropyLoss
 
 =================Temas Adicionales=============================
 https://www.datacamp.com/es/tutorial/softmax-activation-function-in-python
+
 https://www.datacamp.com/es/tutorial/maximum-likelihood-estimation-mle
 https://www.datacamp.com/es/tutorial/loss-function-in-machine-learning
 https://www.datacamp.com/es/tutorial/the-cross-entropy-loss-function-in-machine-learning
